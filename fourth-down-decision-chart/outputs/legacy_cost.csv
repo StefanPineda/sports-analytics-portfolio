@@ -1,0 +1,5 @@
+conversion_rates,scope,points_per_season,wins_per_season
+base,all cells,17.9,0.5
+base,confident cells only,14.0,0.39
+low,all cells,11.0,0.31
+low,confident cells only,9.6,0.27

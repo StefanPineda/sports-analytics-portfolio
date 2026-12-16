@@ -1,0 +1,12 @@
+scenario,top4_pct,change_vs_baseline
+Baseline,2.6,0.0
+No home advantage,2.5,-0.1
+Home advantage x0.9,2.52,-0.08
+Home advantage x1.1,2.85,0.25
+Strengths pulled 25% toward average,5.19,2.59
+Strengths pulled 50% toward average,8.56,5.96
+Promoted clubs pulled halfway to average,2.28,-0.32
+Last 8 matches only,38.67,36.07
+Last 10 matches only,32.31,29.71
+Last 12 matches only,18.65,16.05
+"Half full season, half last 10",11.17,8.57
